@@ -244,6 +244,7 @@
       "title": "Modifica lavoro"
     },
     "errors": {
+      "alreadyRunning": "è già in esecuzione",
       "changeStatus": "Impossibile modificare lo stato dello scheduler.",
       "cronRequired": "Inserisci un'espressione cron.",
       "loadHistory": "Impossibile caricare la cronologia delle esecuzioni.",

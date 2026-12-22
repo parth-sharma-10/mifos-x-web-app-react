@@ -244,6 +244,7 @@
       "title": "Modifier la tâche"
     },
     "errors": {
+      "alreadyRunning": "est déjà en cours d'exécution",
       "changeStatus": "Échec de la modification du statut du planificateur.",
       "cronRequired": "Veuillez saisir une expression cron.",
       "loadHistory": "Échec du chargement de l'historique d'exécution.",

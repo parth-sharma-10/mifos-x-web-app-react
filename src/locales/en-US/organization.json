@@ -244,6 +244,7 @@
       "title": "Edit Job"
     },
     "errors": {
+      "alreadyRunning": "is already running",
       "changeStatus": "Failed to change the scheduler status.",
       "cronRequired": "Please enter a cron expression.",
       "loadHistory": "Failed to load the run history.",
