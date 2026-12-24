@@ -283,6 +283,32 @@
   },
   "investors": "Investisseurs",
   "jobs": {
+    "tabs": {
+      "scheduler": "Tâches planifiées",
+      "workflow": "Tâches de workflow",
+      "cob": "Clôture journalière"
+    },
+    "workflow": {
+      "job": "Tâche",
+      "selectJob": "Sélectionnez une tâche",
+      "step": "Étape métier",
+      "addStep": "Ajouter une étape",
+      "allLinked": "Toutes les étapes sont déjà ajoutées",
+      "moveUp": "Monter {{name}}",
+      "moveDown": "Descendre {{name}}",
+      "remove": "Retirer {{name}}",
+      "removeTitle": "Retirer l'étape",
+      "removeBody": "« {{name}} » sera retirée de la tâche à l'application.",
+      "confirmRemove": "Retirer",
+      "apply": "Appliquer",
+      "saved": "Étapes enregistrées.",
+      "empty": "Cette tâche n'a aucune étape.",
+      "noJobs": "Il n'y a aucune tâche de workflow.",
+      "loading": "Chargement...",
+      "loadFailed": "Impossible de charger les données.",
+      "saveFailed": "Impossible d'enregistrer les étapes.",
+      "targetChanged": "Le serveur ou le locataire a changé dans un autre onglet. Rechargez la page avant d'enregistrer."
+    },
     "edit": {
       "cronExpression": "Expression cron*",
       "cronHelp": "Format Quartz : secondes minutes heures jour-du-mois mois jour-de-la-semaine [année], p. ex. <code>0 1 0 1/1 * ? *</code> s'exécute tous les jours à 00:01.",
@@ -297,7 +323,12 @@
       "loadJobs": "Échec du chargement des tâches planifiées.",
       "nameRequired": "Veuillez saisir un nom de tâche.",
       "notStarted": "n'a pas pu être lancée",
-      "updateJob": "Échec de la mise à jour de la tâche."
+      "updateJob": "Échec de la mise à jour de la tâche.",
+      "inlineCob": "Impossible de lancer le COB immédiat.",
+      "loadCatchUp": "Impossible de charger l'état du rattrapage.",
+      "loadLoan": "Impossible d'ouvrir le prêt.",
+      "loadLocked": "Impossible de charger les prêts verrouillés.",
+      "runCatchUp": "Impossible de démarrer le rattrapage."
     },
     "history": {
       "caption_one": "{{count}} exécution • Page {{page}} sur {{pages}}",
@@ -336,6 +367,34 @@
       "suspendScheduler": "Suspendre le planificateur",
       "suspended": "Suspendu",
       "suspendedHint": "Suspendu : aucune tâche ne s'exécute selon sa planification"
+    },
+    "cob": {
+      "catchUp": "Rattrapage COB",
+      "running": "Le rattrapage est en cours.",
+      "idle": "Le rattrapage n'est pas en cours.",
+      "dates": "Traité jusqu'au {{processed}}. Date d'activité : {{business}}.",
+      "runCatchUp": "Lancer le rattrapage",
+      "lockedLoans": "Prêts verrouillés",
+      "search": "Rechercher dans cette page",
+      "runInline": "Lancer le COB immédiat",
+      "selectAll": "Sélectionner tous les prêts",
+      "selectLoan": "Sélectionner le prêt {{id}}",
+      "openLoan": "Ouvrir le prêt {{id}}",
+      "stacktrace": "Trace d'erreur",
+      "stacktraceTitle": "Trace d'erreur du prêt {{id}}",
+      "loading": "Chargement des prêts verrouillés…",
+      "empty": "Aucun prêt n'est verrouillé.",
+      "noMatch": "Aucun prêt de cette page ne correspond à la recherche.",
+      "page": "Page {{page}}",
+      "columns": {
+        "loanId": "ID du prêt",
+        "lockedOn": "Verrouillé le",
+        "owner": "Détenteur du verrou",
+        "error": "Erreur"
+      },
+      "upToDate": "Tous les prêts sont déjà à jour.",
+      "inlineDone": "Le COB immédiat est terminé.",
+      "retry": "Réessayer"
     }
   },
   "manageCodes": "Gérer les codes",

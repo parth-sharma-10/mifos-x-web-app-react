@@ -283,6 +283,32 @@
   },
   "investors": "Investors",
   "jobs": {
+    "tabs": {
+      "scheduler": "Scheduler Jobs",
+      "workflow": "Workflow Jobs",
+      "cob": "Close of Business"
+    },
+    "workflow": {
+      "job": "Job",
+      "selectJob": "Select a job",
+      "step": "Business step",
+      "addStep": "Add step",
+      "allLinked": "All steps are already added",
+      "moveUp": "Move {{name}} up",
+      "moveDown": "Move {{name}} down",
+      "remove": "Remove {{name}}",
+      "removeTitle": "Remove step",
+      "removeBody": "\"{{name}}\" is removed from the job when you apply.",
+      "confirmRemove": "Remove",
+      "apply": "Apply",
+      "saved": "Steps saved.",
+      "empty": "This job has no steps.",
+      "noJobs": "There are no workflow jobs.",
+      "loading": "Loading...",
+      "loadFailed": "Could not load the data.",
+      "saveFailed": "Could not save the steps.",
+      "targetChanged": "The server or tenant has changed in another tab. Reload the page before saving."
+    },
     "edit": {
       "cronExpression": "Cron Expression*",
       "cronHelp": "Quartz format: seconds minutes hours day-of-month month day-of-week [year], e.g. <code>0 1 0 1/1 * ? *</code> runs every day at 00:01.",
@@ -297,7 +323,12 @@
       "loadJobs": "Failed to load the scheduler jobs.",
       "nameRequired": "Please enter a job name.",
       "notStarted": "could not be started",
-      "updateJob": "Failed to update the job."
+      "updateJob": "Failed to update the job.",
+      "inlineCob": "Failed to run inline COB.",
+      "loadCatchUp": "Failed to load the catch-up status.",
+      "loadLoan": "Failed to open the loan.",
+      "loadLocked": "Failed to load the locked loans.",
+      "runCatchUp": "Failed to start the catch-up."
     },
     "history": {
       "caption_one": "{{count}} run • Page {{page}} of {{pages}}",
@@ -336,6 +367,34 @@
       "suspendScheduler": "Suspend Scheduler",
       "suspended": "Suspended",
       "suspendedHint": "Suspended: no job runs on its schedule"
+    },
+    "cob": {
+      "catchUp": "COB catch-up",
+      "running": "Catch-up is running.",
+      "idle": "Catch-up is not running.",
+      "dates": "Processed up to {{processed}}. Business date: {{business}}.",
+      "runCatchUp": "Run Catch-Up",
+      "lockedLoans": "Locked loans",
+      "search": "Search this page",
+      "runInline": "Run inline COB",
+      "selectAll": "Select all loans",
+      "selectLoan": "Select loan {{id}}",
+      "openLoan": "Open loan {{id}}",
+      "stacktrace": "Stacktrace",
+      "stacktraceTitle": "Stacktrace for loan {{id}}",
+      "loading": "Loading locked loans…",
+      "empty": "No loans are locked.",
+      "noMatch": "No loan on this page matches the search.",
+      "page": "Page {{page}}",
+      "columns": {
+        "loanId": "Loan ID",
+        "lockedOn": "Locked on",
+        "owner": "Lock owner",
+        "error": "Error"
+      },
+      "upToDate": "Every loan is already up to date.",
+      "inlineDone": "Inline COB finished.",
+      "retry": "Try again"
     }
   },
   "manageCodes": "Manage Codes",

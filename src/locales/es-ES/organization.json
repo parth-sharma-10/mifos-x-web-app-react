@@ -283,6 +283,32 @@
   },
   "investors": "Inversores",
   "jobs": {
+    "tabs": {
+      "scheduler": "Tareas programadas",
+      "workflow": "Tareas de flujo de trabajo",
+      "cob": "Cierre de día"
+    },
+    "workflow": {
+      "job": "Tarea",
+      "selectJob": "Seleccione una tarea",
+      "step": "Paso de negocio",
+      "addStep": "Añadir paso",
+      "allLinked": "Ya se han añadido todos los pasos",
+      "moveUp": "Subir {{name}}",
+      "moveDown": "Bajar {{name}}",
+      "remove": "Quitar {{name}}",
+      "removeTitle": "Quitar paso",
+      "removeBody": "\"{{name}}\" se quitará de la tarea al aplicar.",
+      "confirmRemove": "Quitar",
+      "apply": "Aplicar",
+      "saved": "Pasos guardados.",
+      "empty": "Esta tarea no tiene pasos.",
+      "noJobs": "No hay tareas de flujo de trabajo.",
+      "loading": "Cargando...",
+      "loadFailed": "No se pudieron cargar los datos.",
+      "saveFailed": "No se pudieron guardar los pasos.",
+      "targetChanged": "El servidor o el inquilino ha cambiado en otra pestaña. Recargue la página antes de guardar."
+    },
     "edit": {
       "cronExpression": "Expresión cron*",
       "cronHelp": "Formato Quartz: segundos minutos horas día-del-mes mes día-de-la-semana [año]; p. ej., <code>0 1 0 1/1 * ? *</code> se ejecuta todos los días a las 00:01.",
@@ -297,7 +323,12 @@
       "loadJobs": "Error al cargar los trabajos del planificador.",
       "nameRequired": "Por favor, introduzca un nombre para el trabajo.",
       "notStarted": "no se pudo iniciar",
-      "updateJob": "No se pudo actualizar el trabajo."
+      "updateJob": "No se pudo actualizar el trabajo.",
+      "inlineCob": "No se pudo ejecutar el COB inmediato.",
+      "loadCatchUp": "No se pudo cargar el estado de la puesta al día.",
+      "loadLoan": "No se pudo abrir el préstamo.",
+      "loadLocked": "No se pudieron cargar los préstamos bloqueados.",
+      "runCatchUp": "No se pudo iniciar la puesta al día."
     },
     "history": {
       "caption_one": "{{count}} ejecución • Página {{page}} de {{pages}}",
@@ -336,6 +367,34 @@
       "suspendScheduler": "Suspender planificador",
       "suspended": "Suspendido",
       "suspendedHint": "Suspendido: ningún trabajo se ejecuta según su programación"
+    },
+    "cob": {
+      "catchUp": "Puesta al día del COB",
+      "running": "La puesta al día está en curso.",
+      "idle": "La puesta al día no está en curso.",
+      "dates": "Procesado hasta {{processed}}. Fecha operativa: {{business}}.",
+      "runCatchUp": "Ejecutar puesta al día",
+      "lockedLoans": "Préstamos bloqueados",
+      "search": "Buscar en esta página",
+      "runInline": "Ejecutar COB inmediato",
+      "selectAll": "Seleccionar todos los préstamos",
+      "selectLoan": "Seleccionar préstamo {{id}}",
+      "openLoan": "Abrir préstamo {{id}}",
+      "stacktrace": "Traza de error",
+      "stacktraceTitle": "Traza de error del préstamo {{id}}",
+      "loading": "Cargando préstamos bloqueados…",
+      "empty": "No hay préstamos bloqueados.",
+      "noMatch": "Ningún préstamo de esta página coincide con la búsqueda.",
+      "page": "Página {{page}}",
+      "columns": {
+        "loanId": "ID del préstamo",
+        "lockedOn": "Bloqueado el",
+        "owner": "Propietario del bloqueo",
+        "error": "Error"
+      },
+      "upToDate": "Todos los préstamos ya están al día.",
+      "inlineDone": "El COB inmediato ha terminado.",
+      "retry": "Reintentar"
     }
   },
   "manageCodes": "Gestionar códigos",
