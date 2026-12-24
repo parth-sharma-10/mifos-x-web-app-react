@@ -285,7 +285,8 @@
   "jobs": {
     "tabs": {
       "scheduler": "Processi pianificati",
-      "workflow": "Processi di workflow"
+      "workflow": "Processi di workflow",
+      "cob": "Chiusura giornaliera"
     },
     "workflow": {
       "job": "Processo",
@@ -321,7 +322,12 @@
       "loadJobs": "Impossibile caricare i lavori dello scheduler.",
       "nameRequired": "Inserisci un nome per il lavoro.",
       "notStarted": "non è stato possibile avviarlo",
-      "updateJob": "Impossibile aggiornare il lavoro."
+      "updateJob": "Impossibile aggiornare il lavoro.",
+      "inlineCob": "Impossibile eseguire il COB immediato.",
+      "loadCatchUp": "Impossibile caricare lo stato del recupero.",
+      "loadLoan": "Impossibile aprire il prestito.",
+      "loadLocked": "Impossibile caricare i prestiti bloccati.",
+      "runCatchUp": "Impossibile avviare il recupero."
     },
     "history": {
       "caption_one": "{{count}} esecuzione • Pagina {{page}} di {{pages}}",
@@ -360,6 +366,34 @@
       "suspendScheduler": "Sospendi scheduler",
       "suspended": "Sospeso",
       "suspendedHint": "Sospeso: nessun lavoro viene eseguito secondo la pianificazione"
+    },
+    "cob": {
+      "catchUp": "Recupero COB",
+      "running": "Il recupero è in corso.",
+      "idle": "Il recupero non è in corso.",
+      "dates": "Elaborato fino al {{processed}}. Data operativa: {{business}}.",
+      "runCatchUp": "Esegui recupero",
+      "lockedLoans": "Prestiti bloccati",
+      "search": "Cerca in questa pagina",
+      "runInline": "Esegui COB immediato",
+      "selectAll": "Seleziona tutti i prestiti",
+      "selectLoan": "Seleziona il prestito {{id}}",
+      "openLoan": "Apri il prestito {{id}}",
+      "stacktrace": "Traccia errore",
+      "stacktraceTitle": "Traccia errore del prestito {{id}}",
+      "loading": "Caricamento dei prestiti bloccati…",
+      "empty": "Nessun prestito è bloccato.",
+      "noMatch": "Nessun prestito in questa pagina corrisponde alla ricerca.",
+      "page": "Pagina {{page}}",
+      "columns": {
+        "loanId": "ID prestito",
+        "lockedOn": "Bloccato il",
+        "owner": "Proprietario del blocco",
+        "error": "Errore"
+      },
+      "upToDate": "Tutti i prestiti sono già aggiornati.",
+      "inlineDone": "Il COB immediato è terminato.",
+      "retry": "Riprova"
     }
   },
   "manageCodes": "Gestisci codici",
